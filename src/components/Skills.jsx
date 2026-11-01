@@ -1,5 +1,6 @@
 import React, { useRef } from "react";
 import { motion } from "framer-motion";
+import { Sparkles, Cpu } from "lucide-react";
 import {
   SiReact,
   SiNodedotjs,
@@ -34,13 +35,13 @@ const Skills = () => {
     {
       id: "02",
       title: "AI_&_DATA_LOGIC",
-      subtitle: "ML, Neural Nets & Fast APIs",
-      description: "Developing AI product prototypes with neural networks (CNN/LSTM), predictive modeling, and FastAPI services.",
+      subtitle: "Generative AI, LLMs & Python",
+      description: "Building intelligent applications with LLMs, RAG architectures, prompt engineering, Python, and FastAPI backend services.",
       skills: [
         { name: "Python / FastAPI", icon: <SiPython className="w-4 h-4 text-[#3776AB]" /> },
-        { name: "TensorFlow / CNN", icon: <SiTensorflow className="w-4 h-4 text-[#FF6F00]" /> },
-        { name: "Pandas / Scikit-Learn", icon: <SiPandas className="w-4 h-4 text-[#150458]" /> },
-        { name: "Flask / WebSockets", icon: <SiFlask className="w-4 h-4 text-zinc-800" /> }
+        { name: "Generative AI / LLMs", icon: <Sparkles className="w-4 h-4 text-amber-500" /> },
+        { name: "LangChain / RAG", icon: <Cpu className="w-4 h-4 text-indigo-600" /> },
+        { name: "TensorFlow / Pandas", icon: <SiTensorflow className="w-4 h-4 text-[#FF6F00]" /> }
       ]
     },
     {

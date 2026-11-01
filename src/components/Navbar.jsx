@@ -84,7 +84,7 @@ const Navbar = () => {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[10.5px] font-mono font-bold leading-none tracking-tight text-zinc-900">SAINATH</span>
-                  <span className="text-[8px] font-mono text-zinc-400 leading-none mt-1 uppercase hidden sm:inline">FULL-STACK DEV</span>
+                  <span className="text-[8px] font-mono text-zinc-400 leading-none mt-1 uppercase hidden sm:inline">SYSTEM ENG @ TCS</span>
                 </div>
               </a>
 

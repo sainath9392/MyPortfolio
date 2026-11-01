@@ -96,11 +96,11 @@ const About = () => {
               <div className="flex items-center gap-2 mb-1.5">
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                  OPEN TO WORK • ACTIVELY SEEKING OPPORTUNITIES
+                  SYSTEM ENGINEER @ TCS • FULL-STACK & GEN AI
                 </span>
               </div>
               <p className="text-xs sm:text-sm text-zinc-700 font-normal leading-relaxed text-left">
-                Engineering scalable web platforms, backend microservices, and AI-powered interfaces. With a core focus on the <strong className="text-zinc-950">MERN stack and Python/FastAPI</strong>, I build robust, production-ready systems that handle high traffic, secure authentication, and real-time data flows.
+                System Engineer at <strong className="text-zinc-950">Tata Consultancy Services (TCS)</strong> and Full Stack Developer with 1+ years of experience engineering scalable web platforms, backend microservices, and AI-powered interfaces. Blending MERN stack proficiency with enterprise Python development and Generative AI to deliver robust, production-grade systems.
               </p>
             </div>
 
@@ -119,10 +119,10 @@ const About = () => {
               <div className="p-3 rounded-xl bg-white border border-zinc-200/80 shadow-xs hover:border-zinc-300 transition-all flex flex-col gap-1">
                 <div className="flex items-center gap-1.5">
                   <Cpu className="w-3.5 h-3.5 text-red-600" />
-                  <span className="text-[11px] font-mono font-bold text-zinc-900">AI & Real-Time</span>
+                  <span className="text-[11px] font-mono font-bold text-zinc-900">Python & Gen AI</span>
                 </div>
                 <p className="text-[10px] text-zinc-500 leading-snug">
-                  WebSockets, WebRTC video calling, and predictive Python neural nets.
+                  LLMs, RAG pipelines, FastAPI backend services, and intelligent automation.
                 </p>
               </div>
 
@@ -141,15 +141,15 @@ const About = () => {
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 pt-2 border-t border-zinc-200 text-xs font-mono">
               <div className="p-2.5 rounded-xl bg-white border border-zinc-200/80 shadow-2xs">
                 <span className="text-[9px] uppercase tracking-wider text-zinc-400 block mb-0.5">Experience</span>
-                <span className="text-xs text-zinc-900 font-semibold">Ex-TekTree • Deepija • Infosys</span>
+                <span className="text-xs text-zinc-900 font-semibold">TCS • Ex-TekTree • Deepija</span>
               </div>
               <div className="p-2.5 rounded-xl bg-white border border-zinc-200/80 shadow-2xs">
                 <span className="text-[9px] uppercase tracking-wider text-zinc-400 block mb-0.5">Education</span>
                 <span className="text-xs text-zinc-900 font-semibold">B.Tech in AI & ML</span>
               </div>
               <div className="p-2.5 rounded-xl bg-white border border-zinc-200/80 shadow-2xs">
-                <span className="text-[9px] uppercase tracking-wider text-zinc-400 block mb-0.5">Availability</span>
-                <span className="text-xs text-emerald-600 font-bold">Immediately Available</span>
+                <span className="text-[9px] uppercase tracking-wider text-zinc-400 block mb-0.5">Focus</span>
+                <span className="text-xs text-emerald-600 font-bold">Python & Generative AI</span>
               </div>
             </div>
 
@@ -175,7 +175,7 @@ const About = () => {
                     <MapPin className="w-3 h-3 text-red-600" />
                     <span>Hyderabad, India</span>
                   </div>
-                  <span className="text-[9px] font-mono text-emerald-600 font-bold">● Available Immediately</span>
+                  <span className="text-[9px] font-mono text-emerald-600 font-bold">● System Engineer @ TCS</span>
                 </div>
               </div>
 

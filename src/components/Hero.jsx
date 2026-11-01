@@ -18,10 +18,10 @@ const Hero = () => {
 
   // Rotating specialties in the hero intro
   const specialties = [
-    "Full Stack Developer",
-    "AI & ML Engineer",
+    "System Engineer @ TCS",
+    "Python & Generative AI",
     "MERN Stack Specialist",
-    "FastAPI & Python Architect"
+    "Scalable Backend & APIs"
   ];
   const [specialtyIndex, setSpecialtyIndex] = useState(0);
 
@@ -103,7 +103,7 @@ const Hero = () => {
                 ></span>
               </span>
               <span className="text-[11px] font-mono font-medium tracking-wide text-zinc-700">
-                Available for New Roles
+                System Engineer @ TCS
               </span>
               <span className="text-zinc-300 font-mono text-[10px]">|</span>
               <span className="inline-flex items-center gap-1 text-[11px] font-mono text-zinc-500">
@@ -116,7 +116,7 @@ const Hero = () => {
             <div className="flex items-center gap-1.5 mb-1">
               <Sparkles className="w-3 h-3" style={{ color: "var(--theme-accent)" }} />
               <span className="text-[10px] sm:text-xs font-mono tracking-widest uppercase text-zinc-500 font-medium">
-                Full-Stack Software Engineer & AI Specialist
+                System Engineer @ TCS • MERN & Python Gen AI
               </span>
             </div>
 
@@ -151,8 +151,8 @@ const Hero = () => {
 
             {/* Executive Bio */}
             <p className="text-xs sm:text-sm text-zinc-600 font-normal leading-relaxed max-w-xl mb-3.5">
-              Hi, I'm <strong className="text-zinc-900 font-semibold">Sainath Duvvuri</strong> — Full Stack Developer formerly at <span className="text-zinc-900 font-semibold underline decoration-zinc-300 underline-offset-2">TekTree LLC</span>, actively seeking new opportunities. 
-              I design and ship end-to-end production web applications using the <span className="text-zinc-900 font-medium">MERN stack</span>, <span className="text-zinc-900 font-medium">FastAPI/Python</span>, and real-time architectures with high performance and intuitive UX.
+              Hi, I'm <strong className="text-zinc-900 font-semibold">Sainath Duvvuri</strong> — System Engineer at <span className="text-zinc-900 font-semibold underline decoration-zinc-300 underline-offset-2">Tata Consultancy Services</span> (formerly Full Stack Developer at TekTree LLC). 
+              I engineer scalable enterprise software and production web applications combining the <span className="text-zinc-900 font-medium">MERN stack</span>, <span className="text-zinc-900 font-medium">Python & Generative AI</span>, and high-performance backend systems.
             </p>
 
             {/* Primary & Secondary Action CTAs + Social Badges */}
@@ -236,7 +236,7 @@ const Hero = () => {
                 </div>
                 <div className="flex items-center gap-1 text-[9px] font-mono text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200/80">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-                  AVAILABLE_IMMEDIATELY
+                  SYSTEM_ENGINEER_TCS
                 </div>
               </div>
 
@@ -244,15 +244,15 @@ const Hero = () => {
               <div className="space-y-2 mb-2.5">
                 <div className="p-2.5 rounded-lg bg-zinc-50/90 border border-zinc-200/70 hover:border-zinc-300 transition-all">
                   <div className="flex items-start justify-between mb-0.5">
-                    <span className="text-[9px] font-mono uppercase tracking-wider text-zinc-400 font-medium">Recent Experience</span>
-                    <span className="text-[9px] font-mono px-1.5 py-0.2 rounded bg-zinc-200/60 text-zinc-600">Until June 30</span>
+                    <span className="text-[9px] font-mono uppercase tracking-wider text-zinc-400 font-medium">Current Role</span>
+                    <span className="text-[9px] font-mono px-1.5 py-0.2 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 font-semibold">Oct 2026 – Present</span>
                   </div>
                   <h4 className="text-xs sm:text-sm font-semibold text-zinc-900 flex items-center gap-1">
-                    Full Stack Developer
-                    <span className="text-zinc-500 font-normal">@ TekTree LLC</span>
+                    System Engineer
+                    <span className="text-zinc-500 font-normal">@ TCS</span>
                   </h4>
                   <p className="text-[10.5px] text-zinc-500 mt-0.5 leading-snug">
-                    Architected production systems with React, Node.js, Express, MongoDB, and Python APIs.
+                    Engineering Python backend services, Generative AI workflows, and enterprise solutions.
                   </p>
                 </div>
 
@@ -281,8 +281,8 @@ const Hero = () => {
                 
                 <div className="grid grid-cols-2 gap-1.5">
                   {[
+                    { title: "Python & Gen AI", desc: "LLMs, RAG & FastAPI" },
                     { title: "MERN Stack Systems", desc: "React 19, Node.js, MongoDB" },
-                    { title: "AI & Fast APIs", desc: "Python, FastAPI, ML" },
                     { title: "Real-Time Comms", desc: "WebSockets, WebRTC" },
                     { title: "Clean UI/UX", desc: "TailwindCSS, Framer Motion" }
                   ].map((pillar) => (
@@ -312,13 +312,13 @@ const Hero = () => {
                 </div>
                 <div className="flex flex-wrap gap-1">
                   {[
+                    "Python",
+                    "Generative AI",
                     "React.js",
                     "Node.js",
-                    "Python",
                     "MongoDB",
                     "FastAPI",
                     "Express.js",
-                    "Tailwind CSS",
                     "REST APIs"
                   ].map((tech) => (
                     <span
@@ -335,7 +335,7 @@ const Hero = () => {
               <div className="mt-2.5 pt-2 border-t border-zinc-100 flex items-center justify-between text-[9px] font-mono text-zinc-400">
                 <span className="flex items-center gap-1">
                   <Terminal className="w-2.5 h-2.5 text-zinc-400" />
-                  <span>sai.status: ready_to_deploy</span>
+                  <span>sai.status: active_at_tcs</span>
                 </span>
                 <span className="text-zinc-400">v2.5.0</span>
               </div>
