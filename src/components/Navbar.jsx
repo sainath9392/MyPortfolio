@@ -2,11 +2,12 @@ import React, { useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import Button from "./Button";
 import { TiLocationArrow } from "react-icons/ti";
+import { Sun, Moon } from "lucide-react";
 import { useWindowScroll } from "react-use";
 
 const navItems = ["Home", "About", "Skills", "Experience", "Projects"];
 
-const Navbar = () => {
+const Navbar = ({ isDark = false, toggleTheme = () => {} }) => {
   const [isAudioplaying, setIsAudioplaying] = useState(false);
   const [isIndicatorActive, setIsIndicatorActive] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -117,12 +118,31 @@ const Navbar = () => {
               ))}
             </div>
 
-            {/* Right Section: Audio & Mobile Menu Controls */}
-            <div className="flex items-center gap-2 sm:gap-4">
+            {/* Right Section: Theme Toggle, Audio & Mobile Menu Controls */}
+            <div className="flex items-center gap-2 sm:gap-3">
               <div className="hidden lg:flex flex-col items-end">
                 <span className="text-[11px] font-mono font-bold tracking-tight text-red-600">{currentTime}</span>
                 <span className="text-[7.5px] font-mono text-zinc-400 uppercase tracking-widest">LOCAL TIME</span>
               </div>
+
+              {/* Theme Toggle Button */}
+              <button
+                onClick={toggleTheme}
+                aria-label="Toggle dark/light theme"
+                className="flex items-center gap-1.5 sm:gap-2 group border border-zinc-200 bg-zinc-100 hover:bg-zinc-200 px-2.5 py-1.5 rounded-xl transition-all cursor-pointer shadow-2xs"
+              >
+                {isDark ? (
+                  <Sun className="w-3.5 h-3.5 text-amber-500 transition-transform group-hover:rotate-45" />
+                ) : (
+                  <Moon className="w-3.5 h-3.5 text-zinc-700 transition-transform group-hover:-rotate-12" />
+                )}
+                <div className="hidden sm:flex flex-col items-start mr-0.5">
+                  <span className="text-[7px] text-zinc-400 font-mono uppercase leading-none">THEME</span>
+                  <span className="text-[8.5px] font-mono font-bold leading-none mt-0.5 text-zinc-800">
+                    {isDark ? "DARK" : "LIGHT"}
+                  </span>
+                </div>
+              </button>
 
               {/* Audio Signal Button */}
               <button
@@ -171,6 +191,19 @@ const Navbar = () => {
               <span className="uppercase tracking-widest">Navigation</span>
               <span className="text-zinc-500 font-bold">{currentTime}</span>
             </div>
+            
+            {/* Mobile Theme Toggle */}
+            <div className="flex items-center justify-between px-3 py-2 rounded-xl bg-zinc-50 border border-zinc-200/80 mb-1">
+              <span className="text-xs font-mono font-medium text-zinc-600">Theme Mode</span>
+              <button
+                onClick={toggleTheme}
+                className="flex items-center gap-1.5 px-2.5 py-1 rounded-lg border border-zinc-200 bg-white font-mono text-xs font-bold text-zinc-800 shadow-2xs"
+              >
+                {isDark ? <Sun className="w-3.5 h-3.5 text-amber-500" /> : <Moon className="w-3.5 h-3.5 text-zinc-700" />}
+                <span>{isDark ? "Dark" : "Light"}</span>
+              </button>
+            </div>
+
             {navItems.map((item) => (
               <a
                 key={item}

@@ -124,10 +124,7 @@ const Hero = () => {
             <h1 className="text-2xl sm:text-4xl lg:text-[2.75rem] xl:text-5xl font-extrabold tracking-tight text-zinc-950 leading-[1.12] mb-2">
               Building scalable systems with{" "}
               <span 
-                className="text-transparent bg-clip-text inline-block"
-                style={{
-                  backgroundImage: "linear-gradient(135deg, #09090b 20%, var(--theme-accent) 100%)"
-                }}
+                className="text-transparent bg-clip-text inline-block hero-gradient-text"
               >
                 modern code.
               </span>

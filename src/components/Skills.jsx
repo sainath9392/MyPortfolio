@@ -86,13 +86,11 @@ const Skills = () => {
           <span className="text-[10px] text-zinc-500 font-mono tracking-[0.3em] uppercase mb-1 block">
             [ CAPABILITIES // TECHNICAL_MATRIX ]
           </span>
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-mono font-bold text-zinc-950 tracking-tight flex items-center gap-2 justify-start">
-            <span style={{ color: "var(--theme-accent)" }}>{">"}</span>
-            TECHNICAL_<span style={{ color: "var(--theme-accent)" }}>STACK</span>
-            <span 
-              className="w-1.5 h-5 md:w-2 md:h-8 animate-pulse ml-1"
-              style={{ backgroundColor: "var(--theme-accent)", boxShadow: "0 0 10px var(--theme-glow)" }}
-            ></span>
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-950 leading-tight">
+            Technical{" "}
+            <span className="text-transparent bg-clip-text inline-block hero-gradient-text">
+              Stack & Skills.
+            </span>
           </h2>
         </motion.div>
 

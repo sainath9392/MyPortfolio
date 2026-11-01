@@ -24,7 +24,8 @@
 body {
   width: 100dvw;
   overflow-x: hidden;
-  transition: background-color 0.2s ease;
+  background-color: #ffffff;
+  color: #18181b;
   font-family: "General Sans", sans-serif;
 }
 
@@ -665,3 +666,150 @@ html {
     scrollbar-width: none;
   }
 }
+
+/* ==========================================================================
+   TACTICAL DARK THEME SYSTEM
+   ========================================================================== */
+
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #09090b !important;
+  color: #f4f4f5 !important;
+}
+
+/* Background Grids in Dark Mode */
+.dark [style*="rgba(0,0,0,0.04)"] {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px) !important;
+}
+.dark [style*="radial-gradient(circle at 1px 1px, rgba(0, 0, 0, 0.12)"] {
+  background-image: radial-gradient(circle at 1px 1px, rgba(255, 255, 255, 0.15) 1px, transparent 0) !important;
+}
+.dark [style*="linear-gradient(#000 1px"] {
+  background-image: linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px) !important;
+}
+
+/* Surface Backgrounds */
+.dark .bg-white,
+.dark .bg-white\/95,
+.dark .bg-white\/90,
+.dark .bg-white\/80 {
+  background-color: #121215 !important;
+}
+
+.dark .bg-zinc-50,
+.dark .bg-zinc-50\/90,
+.dark .bg-zinc-50\/80,
+.dark .bg-zinc-50\/70 {
+  background-color: #18181c !important;
+}
+
+.dark .bg-zinc-100,
+.dark .bg-zinc-100\/90,
+.dark .bg-zinc-100\/80 {
+  background-color: #1e1e24 !important;
+}
+
+.dark .bg-zinc-200,
+.dark .bg-zinc-200\/60 {
+  background-color: #27272f !important;
+}
+
+/* Card Borders */
+.dark .border-zinc-100,
+.dark .border-zinc-200,
+.dark .border-zinc-200\/90,
+.dark .border-zinc-200\/80,
+.dark .border-zinc-200\/70,
+.dark .border-zinc-200\/60,
+.dark .border-zinc-300,
+.dark .border-zinc-300\/80 {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.dark .border-emerald-200,
+.dark .border-emerald-200\/80 {
+  border-color: rgba(16, 185, 129, 0.3) !important;
+}
+
+.dark .bg-emerald-50 {
+  background-color: rgba(16, 185, 129, 0.12) !important;
+}
+
+.dark .text-emerald-700 {
+  color: #34d399 !important;
+}
+
+/* Typography in Dark Mode */
+.dark .text-zinc-950,
+.dark .text-zinc-900,
+.dark .text-zinc-800 {
+  color: #fafafa !important;
+}
+
+.dark .text-zinc-700 {
+  color: #d4d4d8 !important;
+}
+
+.dark .text-zinc-600 {
+  color: #a1a1aa !important;
+}
+
+.dark .text-zinc-500 {
+  color: #8e8e99 !important;
+}
+
+.dark .text-zinc-400 {
+  color: #71717a !important;
+}
+
+/* Shadows and Glows */
+.dark .shadow-sm,
+.dark .shadow-md,
+.dark .shadow-lg,
+.dark .shadow-xl {
+  box-shadow: 0 12px 36px -8px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.08) !important;
+}
+
+/* Hover States */
+.dark .hover\:bg-zinc-50:hover,
+.dark .hover\:bg-zinc-100:hover,
+.dark .hover\:bg-zinc-200:hover,
+.dark .hover\:bg-zinc-200\/80:hover,
+.dark .hover\:bg-zinc-200\/90:hover,
+.dark .hover\:bg-white:hover {
+  background-color: #27272f !important;
+}
+
+.dark .hover\:border-zinc-300:hover,
+.dark .hover\:border-zinc-400:hover {
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+/* Form Elements */
+.dark input, 
+.dark textarea {
+  background-color: #16161a !important;
+  color: #f4f4f5 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #71717a !important;
+}
+
+/* Hero Title Gradient */
+.hero-gradient-text {
+  background-image: linear-gradient(135deg, #09090b 20%, var(--theme-accent, #dc2626) 100%);
+}
+
+.dark .hero-gradient-text {
+  background-image: linear-gradient(135deg, #f87171 0%, #ef4444 55%, #dc2626 100%) !important;
+  filter: drop-shadow(0 0 16px rgba(239, 68, 68, 0.45));
+}
+

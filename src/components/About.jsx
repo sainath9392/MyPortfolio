@@ -75,13 +75,11 @@ const About = () => {
           <span className="text-[10px] font-mono tracking-[0.3em] uppercase mb-1 block text-zinc-500">
             [ PROFILE // EXECUTIVE_SUMMARY ]
           </span>
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-mono font-bold text-zinc-950 tracking-tight flex items-center gap-2 justify-start uppercase">
-            <span style={{ color: "var(--theme-accent)" }}>{">"}</span>
-            ABOUT_<span style={{ color: "var(--theme-accent)" }}>SAINATH</span>
-            <span 
-              className="w-1.5 h-5 md:w-2 md:h-8 animate-pulse ml-1" 
-              style={{ backgroundColor: "var(--theme-accent)", boxShadow: "0 0 10px var(--theme-glow)" }}
-            ></span>
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-950 leading-tight">
+            About{" "}
+            <span className="text-transparent bg-clip-text inline-block hero-gradient-text">
+              Sainath.
+            </span>
           </h2>
         </motion.div>
 

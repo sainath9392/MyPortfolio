@@ -160,13 +160,11 @@ const Experience = () => {
               System Engineer @ TCS
             </span>
           </div>
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-mono font-bold text-zinc-950 tracking-tight flex items-center gap-2 justify-start">
-            <span style={{ color: "var(--theme-accent)" }}>{">"}</span>
-            WORK_<span style={{ color: "var(--theme-accent)" }}>EXPERIENCE</span>
-            <span 
-              className="w-1.5 h-5 md:w-2 md:h-8 animate-pulse ml-1"
-              style={{ backgroundColor: "var(--theme-accent)", boxShadow: "0 0 10px var(--theme-glow)" }}
-            ></span>
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-950 leading-tight">
+            Work{" "}
+            <span className="text-transparent bg-clip-text inline-block hero-gradient-text">
+              Experience.
+            </span>
           </h2>
         </motion.div>
 

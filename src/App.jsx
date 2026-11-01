@@ -18,53 +18,29 @@ gsap.registerPlugin(ScrollTrigger);
 
 const App = () => {
   const [loading, setLoading] = useState(true);
+  const [isDarkMode, setIsDarkMode] = useState(() => {
+    const saved = localStorage.getItem('portfolio-theme');
+    if (saved) return saved === 'dark';
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+  });
+
+  const toggleTheme = () => {
+    setIsDarkMode((prev) => !prev);
+  };
 
   useEffect(() => {
-    if (!loading) {
-      const hexToRgb = (hex) => {
-        const r = parseInt(hex.slice(1, 3), 16);
-        const g = parseInt(hex.slice(3, 5), 16);
-        const b = parseInt(hex.slice(5, 7), 16);
-        return `${r}, ${g}, ${b}`;
-      };
-
-      const sections = [
-        { id: 'hero', color: '#ffffff', accent: '#dc2626', cardAccent: '#18181b', glow: 'rgba(220,38,38,0.2)' },
-        { id: 'about', color: '#f8fafc', accent: '#dc2626', cardAccent: '#18181b', glow: 'rgba(220,38,38,0.2)' },
-        { id: 'skills', color: '#ffffff', accent: '#dc2626', cardAccent: '#18181b', glow: 'rgba(220,38,38,0.2)' },
-        { id: 'experience', color: '#f8fafc', accent: '#dc2626', cardAccent: '#18181b', glow: 'rgba(220,38,38,0.2)' }, 
-        { id: 'projects', color: '#ffffff', accent: '#dc2626', cardAccent: '#18181b', glow: 'rgba(220,38,38,0.2)' }, 
-        { id: 'contact', color: '#f8fafc', accent: '#dc2626', cardAccent: '#18181b', glow: 'rgba(220,38,38,0.2)' }
-      ];
-
-      sections.forEach((section) => {
-        ScrollTrigger.create({
-          trigger: `#${section.id}`,
-          start: 'top 35%',
-          end: 'bottom 35%',
-          onEnter: () => updateTheme(section),
-          onEnterBack: () => updateTheme(section),
-        });
-      });
-
-      function updateTheme(section) {
-        // Remove all theme classes first
-        const themeClasses = ['theme-hero', 'theme-about', 'theme-skills', 'theme-experience', 'theme-projects', 'theme-contact'];
-        document.body.classList.remove(...themeClasses);
-        
-        // Add the new theme class
-        document.body.classList.add(`theme-${section.id}`);
-
-        gsap.to('body', {
-          backgroundColor: section.color,
-          duration: 0.6,
-          ease: 'power2.out'
-        });
-      }
-
-      ScrollTrigger.refresh();
+    if (isDarkMode) {
+      document.documentElement.classList.add('dark');
+      document.body.classList.add('dark');
+      document.body.style.backgroundColor = '#09090b';
+      localStorage.setItem('portfolio-theme', 'dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+      document.body.classList.remove('dark');
+      document.body.style.backgroundColor = '#ffffff';
+      localStorage.setItem('portfolio-theme', 'light');
     }
-  }, [loading]);
+  }, [isDarkMode]);
 
   return (
     <div className="min-h-screen">
@@ -85,7 +61,7 @@ const App = () => {
       </AnimatePresence>
 
       <main className="relative z-10">
-        <Navbar />
+        <Navbar isDark={isDarkMode} toggleTheme={toggleTheme} />
         <div id="hero"><Hero /></div>
         <About />
         <Skills />

@@ -83,13 +83,11 @@ const Contact = () => {
           <span className="text-[10px] md:text-xs font-mono tracking-[0.3em] uppercase block mb-1 text-zinc-500">
             [ CONTACT // COMM_CHANNEL ]
           </span>
-          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-mono font-bold text-zinc-950 tracking-tight flex items-center gap-2 justify-start uppercase">
-            <span style={{ color: "var(--theme-accent)" }}>{">"}</span>
-            GET_IN_<span style={{ color: "var(--theme-accent)" }}>TOUCH</span>
-            <span 
-              className="w-1.5 h-5 md:w-2 md:h-8 animate-pulse ml-1" 
-              style={{ backgroundColor: "var(--theme-accent)", boxShadow: "0 0 10px var(--theme-glow)" }}
-            ></span>
+          <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-950 leading-tight">
+            Get In{" "}
+            <span className="text-transparent bg-clip-text inline-block hero-gradient-text">
+              Touch.
+            </span>
           </h2>
         </motion.div>
 
@@ -228,7 +226,7 @@ const Contact = () => {
       {/* Footer Technical Stamp */}
       <div className="relative z-10 w-full flex justify-between items-center text-[10px] font-mono text-zinc-500 tracking-widest uppercase border-t border-zinc-200 pt-2 max-w-6xl mx-auto">
         <span>© {new Date().getFullYear()} SAINATH DUVVURI</span>
-        <span className="hidden sm:inline font-semibold">FULL STACK & AI SPECIALIST</span>
+        <span className="hidden sm:inline font-semibold">FULL STACK & AI ENGINEER</span>
         <button 
           onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
           className="hover:text-zinc-950 text-zinc-700 transition-colors cursor-pointer"
