@@ -19,25 +19,6 @@ gsap.registerPlugin(ScrollTrigger);
 const experiences = [
   {
     id: "01",
-    role: "System Engineer",
-    company: "Tata Consultancy Services",
-    period: "Oct 2026 – Present",
-    description: [
-      "Engineering enterprise-scale backend services and system workflows with a primary focus on Python and modern architectures.",
-      "Developing Generative AI capabilities, exploring LLM pipelines, prompt engineering, and intelligent automation.",
-      "Designing clean, modular RESTful APIs, data handling routines, and backend integrations.",
-      "Collaborating across cross-functional engineering teams following agile methodologies, version control, and code quality standards."
-    ],
-    tech: [
-      { name: "Python", icon: <SiPython className="w-3 h-3 text-[#3776AB]" /> },
-      { name: "Generative AI", icon: <Sparkles className="w-3 h-3 text-amber-500" /> },
-      { name: "Enterprise APIs", icon: <Cpu className="w-3 h-3 text-indigo-600" /> },
-      { name: "System Eng", icon: <Terminal className="w-3 h-3 text-zinc-700" /> }
-    ],
-    status: "ACTIVE"
-  },
-  {
-    id: "02",
     role: "Full Stack Developer",
     company: "TekTree LLC",
     period: "Dec 2025 – June 2026",
@@ -57,7 +38,7 @@ const experiences = [
     status: "COMPLETE"
   },
   {
-    id: "03",
+    id: "02",
     role: "Technical Solution Engineer",
     company: "Deepija Telecom Pvt Ltd",
     period: "Sep 2025 – Dec 2025",
@@ -76,7 +57,7 @@ const experiences = [
     status: "COMPLETE"
   },
   {
-    id: "04",
+    id: "03",
     role: "AI Variant Developer Intern",
     company: "Naventra AI Variant",
     period: "May 2025 – Aug 2025",
@@ -94,7 +75,7 @@ const experiences = [
     status: "COMPLETE"
   },
   {
-    id: "05",
+    id: "04",
     role: "Full Stack Developer Intern",
     company: "Infosys Springboard 5.0",
     period: "Feb 2025 – Apr 2025",
@@ -157,7 +138,7 @@ const Experience = () => {
             </span>
             <span className="inline-flex items-center gap-1.5 text-[10px] font-mono text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
-              System Engineer @ TCS
+              Available for Opportunities
             </span>
           </div>
           <h2 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-zinc-950 leading-tight">
